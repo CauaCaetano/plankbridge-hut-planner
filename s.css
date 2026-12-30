@@ -33,3 +33,6 @@ footer{background:var(--v);color:#e9e4d2;padding:28px 2.4vw 32px;font-size:17px;
 #send{padding:204px 0 50px;background-position:calc(50vw - 1260px) -150px;background-size:auto 1240px}form{width:calc(100vw - 40px);max-width:520px;min-width:0;margin:0 auto;padding:78px 24px 24px;transform:rotate(-1deg)}footer{grid-template-columns:1fr;padding:24px 16px}}
 @media(max-width:380px){#painel #cores{gap:4px 6px}#painel #cores span{font-size:12.6px;letter-spacing:-.01em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,#antes.vai{transition:none!important}}
+
+.local{background:var(--c);position:relative;z-index:3}.local .topo{padding:clamp(40px,5vw,78px) clamp(18px,5vw,90px) 26px}.local h2{font-size:clamp(36px,4vw,68px);line-height:1.04}.local .topo p{max-width:54ch;margin-top:8px}.local .vira button{background:var(--b);color:#fff}#palco{background:#c9beab!important}
+#regua path{stroke:var(--v);filter:none}#regua rect{fill:var(--v)}#regua text{fill:var(--v);stroke:#cfc4b199}#barra svg{stroke:var(--v);filter:none}#medida{color:var(--v);text-shadow:none}.mexe svg,.mexe path{stroke:var(--v)!important}.mexe svg{filter:none}.pega.pm{display:none}.aberta :is(#regua text){fill:var(--v)}
